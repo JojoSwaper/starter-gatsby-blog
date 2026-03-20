@@ -1,0 +1,202 @@
+.hero {
+  padding: var(--s-16) 0 var(--s-12);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+}
+
+.heroInner {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.heroInner h1 {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  letter-spacing: -0.03em;
+}
+
+.heroSub {
+  font-size: 1.0625rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Funnel Table */
+.funnelTable {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}
+
+.funnelHeader,
+.funnelRow {
+  display: grid;
+  grid-template-columns: 60px 1.5fr 2fr 100px 80px;
+  gap: var(--s-4);
+  align-items: center;
+  padding: var(--s-4) var(--s-6);
+}
+
+.funnelHeader {
+  background: var(--text);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.funnelRow {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  transition: background 0.15s ease;
+}
+
+.funnelRow:hover {
+  background: var(--muted);
+}
+
+.funnelLayer {
+  font-weight: 800;
+  color: var(--text);
+}
+
+.funnelProduct {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.funnelPrice {
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Principles */
+.principlesSection {
+  background: var(--muted);
+}
+
+.principlesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+}
+
+.principle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.principleNumber {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.principleTitle {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+/* Stack Table */
+.stackTable {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  max-width: 640px;
+}
+
+.stackHeader,
+.stackRow {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr 1fr;
+  gap: var(--s-4);
+  padding: var(--s-4) var(--s-5);
+  align-items: center;
+}
+
+.stackHeader {
+  background: var(--text);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.stackRow {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.stackFunction {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.stackCost {
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Reference Box */
+.referenceBox {
+  background: var(--muted);
+  border-radius: var(--r-lg);
+  padding: var(--s-8);
+}
+
+.referenceBox p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .principlesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .funnelHeader,
+  .funnelRow {
+    grid-template-columns: 40px 1fr 1fr;
+    gap: var(--s-3);
+    padding: var(--s-3) var(--s-4);
+  }
+
+  .funnelRow > span:nth-child(3),
+  .funnelHeader > span:nth-child(3) {
+    display: none;
+  }
+
+  .stackHeader,
+  .stackRow {
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--s-3);
+  }
+
+  .stackRow > span:last-child,
+  .stackHeader > span:last-child {
+    display: none;
+  }
+}

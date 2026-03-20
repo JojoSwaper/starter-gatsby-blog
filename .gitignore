@@ -63,12 +63,14 @@ public
 # Gatsby cache folder
 .cache
 
-# Contentful config file
-.contentful.json
-
 # Local Netlify folder
 .netlify
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Editor
+.vscode
+.idea
+*.swp

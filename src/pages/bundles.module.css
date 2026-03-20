@@ -1,0 +1,282 @@
+.hero {
+  padding: var(--s-16) 0 var(--s-10);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+}
+
+.hero h1 {
+  max-width: 580px;
+  margin: var(--s-3) 0 var(--s-4);
+}
+
+.heroSub {
+  max-width: 520px;
+  font-size: 1.0625rem;
+}
+
+/* Bundle Grid */
+.bundleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-5);
+  align-items: start;
+}
+
+.bundleCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  position: relative;
+}
+
+.bundleCardFeatured {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.bundleBadge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bundleTop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.bundleEmoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.bundleName {
+  font-size: 1.375rem;
+  letter-spacing: -0.02em;
+}
+
+.bundleTagline {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* Pricing */
+.bundlePricing {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-5) 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+}
+
+.price {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--text);
+}
+
+.originalPrice {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.savings {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--success);
+  background: #e6f5ec;
+  padding: 2px var(--s-2);
+  border-radius: 4px;
+}
+
+/* Template List */
+.bundleTemplates,
+.bundleBonuses {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.includesLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.templateList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.templateItem {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.bonusList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.bonusItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.bonusCheck {
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  margin-top: 2px;
+}
+
+/* Comparison */
+.comparisonNote {
+  background: var(--muted);
+  border-radius: var(--r-lg);
+  padding: var(--s-8) var(--s-10);
+}
+
+.comparisonNote h3 {
+  font-size: 1.375rem;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--s-6);
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-6);
+}
+
+.comparisonItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.comparisonEmoji {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.comparisonItem h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.comparisonItem p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* Testimonials */
+.testimonialsSection {
+  background: var(--muted);
+}
+
+.testimonial {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.quote {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text);
+  font-style: italic;
+  flex: 1;
+}
+
+.testimonialFooter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  margin-top: auto;
+}
+
+.name {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.role {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* FAQ */
+.faq {
+  padding: var(--s-5) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.faq:first-of-type {
+  border-top: 1px solid var(--border);
+}
+
+.faqQ {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: var(--s-2);
+  letter-spacing: -0.01em;
+}
+
+.faqA {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+@media (max-width: 1024px) {
+  .bundleGrid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .comparisonGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .comparisonNote {
+    padding: var(--s-6);
+  }
+}

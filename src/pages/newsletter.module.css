@@ -1,0 +1,199 @@
+.hero {
+  padding: var(--s-16) 0 var(--s-12);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+}
+
+.heroInner {
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.heroInner h1 {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.heroSub {
+  font-size: 1.0625rem;
+  color: var(--text-secondary);
+}
+
+.heroCounts {
+  display: flex;
+  gap: var(--s-8);
+  margin-top: var(--s-2);
+}
+
+.heroCount {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.heroCountValue {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.heroCountLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* Newsletter Cards */
+.newsletterGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-6);
+}
+
+.newsletterCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.nlEmoji {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.nlMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.nlTone {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.nlName {
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.nlDesc {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.nlTopics {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.nlTopic {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  font-size: 0.9375rem;
+  color: var(--text);
+}
+
+.nlTopicDot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-top: 7px;
+}
+
+/* Recent Issues */
+.recentSection {
+  background: var(--muted);
+  padding-bottom: var(--s-12);
+}
+
+.issueList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+}
+
+.issue {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--s-5) var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.issueMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.issueNewsletter {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.issueTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.issueDate {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  margin-top: auto;
+}
+
+/* Principle Box */
+.principleBox {
+  text-align: center;
+  padding: var(--s-12) var(--s-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.principleEmoji {
+  font-size: 2.5rem;
+}
+
+.principle {
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--text);
+  max-width: 520px;
+}
+
+.principleAttrib {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .newsletterGrid,
+  .issueList {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCounts {
+    gap: var(--s-6);
+  }
+}

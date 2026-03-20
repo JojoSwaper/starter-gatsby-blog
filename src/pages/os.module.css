@@ -1,0 +1,516 @@
+/* Pre-launch Banner */
+.launchBanner {
+  background: var(--text);
+  color: #fff;
+  padding: var(--s-3) var(--s-6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-4);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  padding: var(--s-16) 0;
+  background: linear-gradient(180deg, #fff 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--s-12);
+  align-items: center;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+
+.osLabel {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.heroTitle {
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.heroDesc {
+  font-size: 1.0625rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* Price Comparison */
+.priceComparison {
+  display: flex;
+  gap: var(--s-8);
+  padding: var(--s-5) 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.priceLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.launchPrice {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+
+.standardPrice {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.priceSave {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.priceNote {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+/* Waitlist Form */
+.waitlistForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.waitlistInput {
+  height: 52px;
+  padding: 0 var(--s-4);
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-md);
+  font-size: 1rem;
+  font-family: var(--font);
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.waitlistInput:focus {
+  border-color: var(--text);
+}
+
+.waitlistNote {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Waitlist Success */
+.waitlistSuccess {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-4);
+  background: var(--muted);
+  border-radius: var(--r-md);
+  padding: var(--s-5) var(--s-6);
+}
+
+.successIcon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  background: var(--success);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.waitlistSuccess h3 {
+  font-size: 1.125rem;
+  margin-bottom: var(--s-1);
+}
+
+.waitlistSuccess p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+/* OS Mockup */
+.heroVisual {
+  display: flex;
+  justify-content: center;
+}
+
+.osMockup {
+  width: 100%;
+  max-width: 360px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.mockupHeader {
+  background: var(--text);
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-3) var(--s-4);
+}
+
+.mockupDots {
+  display: flex;
+  gap: 6px;
+}
+
+.mockupDots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.mockupTitle {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.mockupSidebar {
+  padding: var(--s-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+
+.mockupSidebarItem {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-sm);
+  font-size: 0.9375rem;
+  color: var(--text);
+  transition: background 0.15s ease;
+}
+
+.mockupSidebarItem:first-child {
+  background: var(--muted);
+  font-weight: 600;
+}
+
+.mockupSidebarItem:hover {
+  background: var(--muted);
+}
+
+/* Modules */
+.sectionIntro {
+  max-width: 580px;
+  margin-bottom: var(--s-10);
+}
+
+.sectionIntro h2 {
+  margin: var(--s-3) 0 var(--s-3);
+}
+
+.modulesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-4);
+}
+
+.moduleCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  transition: box-shadow 0.2s ease;
+}
+
+.moduleCard:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.moduleCardFeatured {
+  grid-column: span 1;
+  border-color: var(--accent);
+}
+
+.moduleIcon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.moduleName {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.moduleDesc {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* Includes Section */
+.includesSection {
+  background: var(--muted);
+}
+
+.includesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-12);
+  align-items: start;
+}
+
+.includesList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.includesItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  font-size: 1.0625rem;
+  color: var(--text);
+}
+
+.includesCheck {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background: var(--success);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-top: 1px;
+}
+
+.includesQuote {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-8);
+}
+
+.quoteText {
+  font-size: 1.125rem;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--text);
+  margin-bottom: var(--s-4);
+}
+
+.includesQuote footer {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 640px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+
+.timelineStep {
+  display: flex;
+  gap: var(--s-5);
+  padding-bottom: var(--s-8);
+  position: relative;
+}
+
+.timelineDot {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--muted);
+  border: 2px solid var(--border);
+  z-index: 1;
+  margin-top: 2px;
+}
+
+.timelineStepCurrent .timelineDot {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.timelineContent {
+  padding-top: 4px;
+}
+
+.timelinePhase {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: var(--s-1);
+}
+
+.timelineStepCurrent .timelinePhase {
+  color: var(--accent);
+}
+
+.timelineTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: var(--s-2);
+}
+
+.timelineDesc {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* Pricing Note */
+.pricingNote {
+  background: var(--muted);
+  border-radius: var(--r-lg);
+  padding: var(--s-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.pricingNote h3 {
+  font-size: 1.375rem;
+  letter-spacing: -0.02em;
+}
+
+.pricingNote p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* Final CTA */
+.finalCta {
+  background: var(--text);
+  padding: var(--s-16) 0;
+}
+
+.finalCtaInner {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.finalCtaInner h2 {
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+.finalCtaInner > p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 1.0625rem;
+}
+
+.finalForm {
+  display: flex;
+  gap: var(--s-3);
+}
+
+.finalForm .waitlistInput {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  flex: 1;
+}
+
+.finalForm .waitlistInput::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.finalCta .waitlistNote {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 900px) {
+  .heroInner,
+  .includesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroVisual {
+    display: none;
+  }
+
+  .modulesGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .modulesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .priceComparison {
+    flex-direction: column;
+    gap: var(--s-4);
+  }
+
+  .finalForm {
+    flex-direction: column;
+  }
+}
